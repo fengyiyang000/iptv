@@ -1,0 +1,261 @@
+#EXTM3U
+#EXTINF:-1 group-title="央视",CCTV1
+http://45.192.97.170:8880/play/37238.m3u8
+#EXTINF:-1 group-title="央视",CCTV2
+http://45.192.97.170:8880/play/37239.m3u8
+#EXTINF:-1 group-title="央视",CCTV3
+http://45.192.97.170:8880/play/37240.m3u8
+#EXTINF:-1 group-title="央视",CCTV4
+http://45.192.97.170:8880/play/37241.m3u8
+#EXTINF:-1 group-title="央视",CCTV5
+http://45.192.97.170:8880/play/37244.m3u8
+#EXTINF:-1 group-title="央视",CCTV5+
+http://45.192.97.170:8880/play/37245.m3u8
+#EXTINF:-1 group-title="央视",CCTV6
+http://45.192.97.170:8880/play/37246.m3u8
+#EXTINF:-1 group-title="央视",CCTV7
+http://45.192.97.170:8880/play/37247.m3u8
+#EXTINF:-1 group-title="央视",CCTV8
+http://45.192.97.170:8880/play/37248.m3u8
+#EXTINF:-1 group-title="央视",CCTV9
+http://45.192.97.170:8880/play/37249.m3u8
+#EXTINF:-1 group-title="央视",CCTV10
+http://45.192.97.170:8880/play/37250.m3u8
+#EXTINF:-1 group-title="央视",CCTV11
+http://45.192.97.170:8880/play/37251.m3u8
+#EXTINF:-1 group-title="央视",CCTV12
+http://45.192.97.170:8880/play/37252.m3u8
+#EXTINF:-1 group-title="央视",CCTV13
+http://45.192.97.170:8880/play/37253.m3u8
+#EXTINF:-1 group-title="央视",CCTV14
+http://45.192.97.170:8880/play/37254.m3u8
+#EXTINF:-1 group-title="央视",CCTV15
+http://45.192.97.170:8880/play/37255.m3u8
+#EXTINF:-1 group-title="央视",CCTV16奥林匹克
+http://45.192.97.170:8880/play/120567.m3u8
+#EXTINF:-1 group-title="央视",CCTV17
+http://45.192.97.170:8880/play/37256.m3u8
+#EXTINF:-1 group-title="省台",北京卫视
+http://45.192.97.170:8880/play/120518.m3u8
+#EXTINF:-1 group-title="省台",江苏卫视
+http://45.192.97.170:8880/play/120519.m3u8
+#EXTINF:-1 group-title="省台",东方卫视
+http://45.192.97.170:8880/play/120520.m3u8
+#EXTINF:-1 group-title="省台",浙江卫视
+http://45.192.97.170:8880/play/120521.m3u8
+#EXTINF:-1 group-title="省台",湖南卫视
+http://45.192.97.170:8880/play/120522.m3u8
+#EXTINF:-1 group-title="省台",湖北卫视
+http://45.192.97.170:8880/play/120523.m3u8
+#EXTINF:-1 group-title="省台",广东卫视
+http://45.192.97.170:8880/play/120524.m3u8
+#EXTINF:-1 group-title="省台",广西卫视
+http://45.192.97.170:8880/play/120525.m3u8
+#EXTINF:-1 group-title="省台",黑龙江卫视
+http://45.192.97.170:8880/play/120526.m3u8
+#EXTINF:-1 group-title="省台",海南卫视
+http://45.192.97.170:8880/play/120527.m3u8
+#EXTINF:-1 group-title="省台",重庆卫视
+http://45.192.97.170:8880/play/120528.m3u8
+#EXTINF:-1 group-title="省台",深圳卫视
+http://45.192.97.170:8880/play/120529.m3u8
+#EXTINF:-1 group-title="省台",四川卫视
+http://45.192.97.170:8880/play/120530.m3u8
+#EXTINF:-1 group-title="省台",河南卫视
+http://45.192.97.170:8880/play/120531.m3u8
+#EXTINF:-1 group-title="省台",东南卫视
+http://45.192.97.170:8880/play/120532.m3u8
+#EXTINF:-1 group-title="省台",贵州卫视
+http://45.192.97.170:8880/play/120533.m3u8
+#EXTINF:-1 group-title="省台",江西卫视
+http://45.192.97.170:8880/play/120534.m3u8
+#EXTINF:-1 group-title="省台",辽宁卫视
+http://45.192.97.170:8880/play/120535.m3u8
+#EXTINF:-1 group-title="省台",安徽卫视
+http://45.192.97.170:8880/play/120536.m3u8
+#EXTINF:-1 group-title="省台",河北卫视
+http://45.192.97.170:8880/play/120537.m3u8
+#EXTINF:-1 group-title="省台",山东卫视
+http://45.192.97.170:8880/play/120538.m3u8
+#EXTINF:-1 group-title="省台",天津卫视
+http://45.192.97.170:8880/play/120539.m3u8
+#EXTINF:-1 group-title="省台",吉林卫视
+http://45.192.97.170:8880/play/120540.m3u8
+#EXTINF:-1 group-title="省台",陕西卫视
+http://45.192.97.170:8880/play/120541.m3u8
+#EXTINF:-1 group-title="省台",宁夏卫视
+http://45.192.97.170:8880/play/120542.m3u8
+#EXTINF:-1 group-title="省台",内蒙古卫视
+http://45.192.97.170:8880/play/120543.m3u8
+#EXTINF:-1 group-title="省台",云南卫视
+http://45.192.97.170:8880/play/120544.m3u8
+#EXTINF:-1 group-title="省台",山西卫视
+http://45.192.97.170:8880/play/120545.m3u8
+#EXTINF:-1 group-title="省台",青海卫视
+http://45.192.97.170:8880/play/120546.m3u8
+#EXTINF:-1 group-title="省台",西藏卫视
+http://45.192.97.170:8880/play/120547.m3u8
+#EXTINF:-1 group-title="省台",新疆卫视
+http://45.192.97.170:8880/play/120550.m3u8
+#EXTINF:-1 group-title="省台",甘肃卫视
+http://45.192.97.170:8880/play/1574.m3u8
+#EXTINF:-1 group-title="省台",兵团卫视
+http://45.192.97.170:8880/play/97416.m3u8
+#EXTINF:-1 group-title="地方",河南都市
+http://45.192.97.170:8880/play/6287.m3u8
+#EXTINF:-1 group-title="地方",河南民生
+http://45.192.97.170:8880/play/6288.m3u8
+#EXTINF:-1 group-title="地方",河南法治
+http://45.192.97.170:8880/play/6289.m3u8
+#EXTINF:-1 group-title="地方",河南电视剧
+http://45.192.97.170:8880/play/6290.m3u8
+#EXTINF:-1 group-title="地方",河南新闻
+http://45.192.97.170:8880/play/6291.m3u8
+#EXTINF:-1 group-title="地方",河南公共
+http://45.192.97.170:8880/play/6292.m3u8
+#EXTINF:-1 group-title="地方",河南乡村
+http://45.192.97.170:8880/play/6293.m3u8
+#EXTINF:-1 group-title="地方",河南梨园
+http://45.192.97.170:8880/play/6294.m3u8
+#EXTINF:-1 group-title="地方",文物宝库
+http://45.192.97.170:8880/play/6295.m3u8
+#EXTINF:-1 group-title="地方",武术世界
+http://45.192.97.170:8880/play/6296.m3u8
+#EXTINF:-1 group-title="地方",睛彩中原
+http://45.192.97.170:8880/play/6297.m3u8
+#EXTINF:-1 group-title="地方",移动戏曲
+http://45.192.97.170:8880/play/6298.m3u8
+#EXTINF:-1 group-title="地方",象视界
+http://45.192.97.170:8880/play/6299.m3u8
+#EXTINF:-1 group-title="地方",郑州新闻综合
+http://45.192.97.170:8880/play/6300.m3u8
+#EXTINF:-1 group-title="地方",开封新闻综合
+http://45.192.97.170:8880/play/6301.m3u8
+#EXTINF:-1 group-title="地方",洛阳新闻综合
+http://45.192.97.170:8880/play/6302.m3u8
+#EXTINF:-1 group-title="地方",安阳新闻综合
+http://45.192.97.170:8880/play/6303.m3u8
+#EXTINF:-1 group-title="地方",鹤壁新闻综合
+http://45.192.97.170:8880/play/6304.m3u8
+#EXTINF:-1 group-title="地方",新乡新闻综合
+http://45.192.97.170:8880/play/6305.m3u8
+#EXTINF:-1 group-title="地方",焦作新闻综合
+http://45.192.97.170:8880/play/6306.m3u8
+#EXTINF:-1 group-title="地方",濮阳新闻综合
+http://45.192.97.170:8880/play/6307.m3u8
+#EXTINF:-1 group-title="地方",许昌新闻综合
+http://45.192.97.170:8880/play/6308.m3u8
+#EXTINF:-1 group-title="地方",漯河新闻综合
+http://45.192.97.170:8880/play/6309.m3u8
+#EXTINF:-1 group-title="地方",三门峡新闻综合
+http://45.192.97.170:8880/play/6310.m3u8
+#EXTINF:-1 group-title="地方",南阳新闻综合
+http://45.192.97.170:8880/play/6311.m3u8
+#EXTINF:-1 group-title="地方",商丘新闻综合
+http://45.192.97.170:8880/play/6312.m3u8
+#EXTINF:-1 group-title="地方",信阳新闻综合
+http://45.192.97.170:8880/play/6313.m3u8
+#EXTINF:-1 group-title="地方",周口新闻综合
+http://45.192.97.170:8880/play/6314.m3u8
+#EXTINF:-1 group-title="地方",驻马店新闻综合
+http://45.192.97.170:8880/play/6315.m3u8
+#EXTINF:-1 group-title="地方",济源新闻综合
+http://45.192.97.170:8880/play/6316.m3u8
+#EXTINF:-1 group-title="地方",浙江影视
+http://45.192.97.170:8880/play/11750.m3u8
+#EXTINF:-1 group-title="地方",浙江新闻
+http://45.192.97.170:8880/play/11751.m3u8
+#EXTINF:-1 group-title="地方",浙江数码时代
+http://45.192.97.170:8880/play/11754.m3u8
+#EXTINF:-1 group-title="地方",浙江生活
+http://45.192.97.170:8880/play/11755.m3u8
+#EXTINF:-1 group-title="地方",浙江钱江都市
+http://45.192.97.170:8880/play/11756.m3u8
+#EXTINF:-1 group-title="地方",浙江民生
+http://45.192.97.170:8880/play/11760.m3u8
+#EXTINF:-1 group-title="地方",浙江经济生活
+http://45.192.97.170:8880/play/11763.m3u8
+#EXTINF:-1 group-title="地方",浙江经济
+http://45.192.97.170:8880/play/11764.m3u8
+#EXTINF:-1 group-title="地方",浙江教育
+http://45.192.97.170:8880/play/11765.m3u8
+#EXTINF:-1 group-title="地方",浙江教科影视
+http://45.192.97.170:8880/play/11767.m3u8
+#EXTINF:-1 group-title="地方",浙江国际
+http://45.192.97.170:8880/play/11768.m3u8
+#EXTINF:-1 group-title="地方",浙江公共新闻
+http://45.192.97.170:8880/play/11769.m3u8
+#EXTINF:-1 group-title="地方",浙江萧山综合
+http://45.192.97.170:8880/play/6355.m3u8
+#EXTINF:-1 group-title="地方",浙江文成新闻综合
+http://45.192.97.170:8880/play/6356.m3u8
+#EXTINF:-1 group-title="地方",浙江新昌新闻综合
+http://45.192.97.170:8880/play/6357.m3u8
+#EXTINF:-1 group-title="地方",浙江东阳影视生活
+http://45.192.97.170:8880/play/6358.m3u8
+#EXTINF:-1 group-title="地方",浙江龙游新闻综合
+http://45.192.97.170:8880/play/6359.m3u8
+#EXTINF:-1 group-title="地方",浙江龙游生活娱乐
+http://45.192.97.170:8880/play/6360.m3u8
+#EXTINF:-1 group-title="地方",浙江开化国家公园
+http://45.192.97.170:8880/play/6361.m3u8
+#EXTINF:-1 group-title="地方",浙江衢江新闻综合
+http://45.192.97.170:8880/play/6369.m3u8
+#EXTINF:-1 group-title="地方",浙江青田电视台
+http://45.192.97.170:8880/play/6366.m3u8
+#EXTINF:-1 group-title="地方",浙江松阳新闻综合
+http://45.192.97.170:8880/play/6368.m3u8
+#EXTINF:-1 group-title="地方",浙江庆元新闻综合
+http://45.192.97.170:8880/play/6365.m3u8
+#EXTINF:-1 group-title="地方",浙江诸暨新闻综合
+http://45.192.97.170:8880/play/6367.m3u8
+#EXTINF:-1 group-title="地方",广州综合
+http://45.192.97.170:8880/play/6378.m3u8
+#EXTINF:-1 group-title="地方",广州新闻
+http://45.192.97.170:8880/play/6381.m3u8
+#EXTINF:-1 group-title="地方",广州南国
+http://45.192.97.170:8880/play/6382.m3u8
+#EXTINF:-1 group-title="地方",番禺电视台
+http://45.192.97.170:8880/play/6385.m3u8
+#EXTINF:-1 group-title="地方",河源综合
+http://45.192.97.170:8880/play/6384.m3u8
+#EXTINF:-1 group-title="地方",东莞新闻综合
+http://45.192.97.170:8880/play/6386.m3u8
+#EXTINF:-1 group-title="地方",四川科教
+http://45.192.97.170:8880/play/6387.m3u8
+#EXTINF:-1 group-title="地方",四川广安公共
+http://45.192.97.170:8880/play/6388.m3u8
+#EXTINF:-1 group-title="地方",四川甘孜综合
+http://45.192.97.170:8880/play/6389.m3u8
+#EXTINF:-1 group-title="地方",四川金堂电视台
+http://45.192.97.170:8880/play/6390.m3u8
+#EXTINF:-1 group-title="地方",四川金川乡村
+http://45.192.97.170:8880/play/6391.m3u8
+#EXTINF:-1 group-title="地方",四川金川新闻综合
+http://45.192.97.170:8880/play/6392.m3u8
+#EXTINF:-1 group-title="地方",四川长宁综合
+http://45.192.97.170:8880/play/6393.m3u8
+#EXTINF:-1 group-title="地方",呼和浩特新闻综合
+http://45.192.97.170:8880/play/6394.m3u8
+#EXTINF:-1 group-title="地方",包头新闻综合
+http://45.192.97.170:8880/play/6395.m3u8
+#EXTINF:-1 group-title="地方",赤峰新闻综合
+http://45.192.97.170:8880/play/6396.m3u8
+#EXTINF:-1 group-title="地方",鄂尔多斯新闻综合
+http://45.192.97.170:8880/play/6397.m3u8
+#EXTINF:-1 group-title="地方",乌兰察布新闻综合
+http://45.192.97.170:8880/play/6398.m3u8
+#EXTINF:-1 group-title="地方",呼伦贝尔新闻综合
+http://45.192.97.170:8880/play/6399.m3u8
+#EXTINF:-1 group-title="地方",巴彦淖尔新闻综合
+http://45.192.97.170:8880/play/6400.m3u8
+#EXTINF:-1 group-title="地方",阿拉善新闻综合
+http://45.192.97.170:8880/play/6401.m3u8
+#EXTINF:-1 group-title="地方",通辽新闻综合
+http://45.192.97.170:8880/play/6402.m3u8
+#EXTINF:-1 group-title="地方",乌海新闻综合
+http://45.192.97.170:8880/play/6403.m3u8
+#EXTINF:-1 group-title="地方",兴安盟新闻综合
+http://45.192.97.170:8880/play/6404.m3u8
+#EXTINF:-1 group-title="地方",锡林郭勒综合
+http://45.192.97.170:8880/play/6405.m3u8
